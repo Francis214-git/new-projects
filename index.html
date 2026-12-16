@@ -1,0 +1,152 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Franklin | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Franklin.</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Franklin</span></h1>
+
+            <h2>I'm a <span>Front-end developer</span></h2>
+            <img src="IMG-20260709-WA0188[1].jpg" alt="">
+
+            <p>
+                I create beautiful, responsive and user-friendly
+                websites. I'm passionate about technology,
+                programming and building amazing digital experiences.
+            </p>
+
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+
+        <p class="section-text">
+            I'm an aspiring developer passionate about technology
+            and software development. I enjoy turning ideas into
+            functional and beautiful digital experiences.
+            I'm constantly learning and improving my programming skills.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill">
+                <h3>HTML</h3>
+                <p>Structure of websites</p>
+            </div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+                <p>Website styling</p>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <p>Website functionality</p>
+            </div>
+
+            <div class="skill">
+                <h3>Responsive Design</h3>
+                <p>Mobile-friendly websites</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2>My Projects</h2>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Websites</button>
+            <button class="filter-btn" data-filter="app">Applications</button>
+        </div>
+
+        <div class="projects-container">
+
+            <div class="project-card" data-category="web">
+                <h3>Travel Website</h3>
+                <p>A responsive website for exploring travel destinations.</p>
+                 <a href="file:///C:/travel%20blog%20prj/index.html"
+       target="_blank"
+       class="project-link">
+        View Project →
+    </a>
+            </div>
+
+
+            <div class="project-card" data-category="web">
+                <h3>Personal Portfolio</h3>
+                <p>A website showcasing my skills and projects.</p>
+                 <a href="file:///C:/portfolio%20project/index.html?#projects"
+       target="_blank"
+       class="project-link">
+        View Project →
+    </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+
+        <p class="section-text">
+            Have a project in mind? Let's connect.
+        </p>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <textarea id="message" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>©  Franklin. All Rights Reserved.</p>
+    </footer>
+
+
+</body>
+</html>
